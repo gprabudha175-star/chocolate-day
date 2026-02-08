@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Happy Chocolate Day Sharvari 🍫🤍</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- GOOGLE FONTS -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Pacifico&display=swap"
+        rel="stylesheet">
+
+    <!-- MAIN CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- TOP CHOCOLATE DRIP -->
+    <div class="chocolate-drip"></div>
+
+    <!-- BACKGROUND MUSIC -->
+    <audio id="bgMusic" preload="auto">
+        <source src="assets/music/heeriye.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- FLOATING EMOJIS -->
+    <div id="floating-layer"></div>
+
+    <!-- ================= SCENE 0 : START ================= -->
+    <section class="scene active fade-blur">
+        <div class="content">
+            <h1 class="colorful-title">🍫 Chocolate Day</h1>
+
+            <p class="big-text colorful-text">
+                This is something made slowly, carefully,
+                with warmth and sweetness.
+            </p>
+
+            <p class="big-text colorful-text">
+                Tap below to start the music and the journey 🤎
+            </p>
+
+            <button id="startBtn">Start 💕</button>
+        </div>
+    </section>
+
+    <!-- ================= SCENE 1 ================= -->
+    <section class="scene slide-up">
+        <div class="content">
+            <p class="typing big-text colorful-text" data-text="Hey Sharvari 🍫"></p>
+            <p class="typing big-text colorful-text" data-text="Today isn’t about big promises or dramatic words."></p>
+            <p class="typing big-text colorful-text" data-text="It’s about something simple."></p>
+            <p class="typing big-text colorful-text" data-text="Something sweet. 🤎"></p>
+        </div>
+    </section>
+
+    <!-- ================= SCENE 2 ================= -->
+    <section class="scene zoom-rotate">
+        <div class="content">
+            <p class="typing big-text colorful-text" data-text="Just like chocolate…"></p>
+            <p class="typing big-text colorful-text" data-text="you don’t need to try too hard to make things better.">
+            </p>
+            <p class="typing big-text colorful-text" data-text="Your presence alone brings warmth and comfort."></p>
+        </div>
+    </section>
+
+    <!-- ================= SCENE 3 ================= -->
+    <section class="scene fade-slide">
+        <div class="content">
+            <p class="typing big-text colorful-text-marathi" data-text="काही लोक आयुष्यात गोडवा घेऊन येतात…"></p>
+            <p class="typing big-text colorful-text-marathi" data-text="मोठ्या शब्दांशिवाय, कोणताही गोंधळ न करता."></p>
+            <p class="typing big-text colorful-text" data-text="And you are one of those people."></p>
+        </div>
+    </section>
+
+    <!-- ================= SCENE 4 : CHOCOLATE GIF ================= -->
+    <section class="scene zoom-fade">
+        <div class="content">
+            <img src="assets/gifs/chocolate.gif" class="chocolate-gif" alt="Chocolate GIF">
+            <p class="typing big-text colorful-text" data-text="If sweetness had a feeling…"></p>
+            <p class="typing big-text colorful-text" data-text="this is exactly how it would feel. 🍫"></p>
+        </div>
+    </section>
+
+    <!-- ================= SCENE 5 : PHOTO ================= -->
+    <section class="scene slide-up-strong">
+        <div class="content">
+            <div class="photo-frame">
+                <img src="assets/gifs/photo.jpg" alt="Photo">
+            </div>
+            <p class="typing big-text colorful-text" data-text="Some smiles don’t need explanations."></p>
+            <p class="typing big-text colorful-text" data-text="They quietly make everything better."></p>
+        </div>
+    </section>
+
+    <!-- ================= SCENE 6 : FINAL MESSAGE ================= -->
+    <section class="scene glow-zoom" id="finalMessageScene">
+        <div class="content">
+            <h1 class="typing chocolate-title" data-text="Happy Chocolate Day, Sharuu 🍫"></h1>
+
+            <p class="typing big-text colorful-text" data-text="This wish comes from a very genuine place."></p>
+            <p class="typing big-text colorful-text" data-text="I hope today feels warm, sweet, and special."></p>
+
+            <button id="chocoBtn" class="hidden-btn">
+                Click here to get your chocolates 🍫
+            </button>
+        </div>
+    </section>
+
+    <!-- ================= SCENE 7 : CHOCOLATE GIFT ================= -->
+    <section class="scene chocolate-gift-scene" id="chocolateGiftScene">
+
+        <!-- FIXED CORNERS -->
+        <div class="fixed-choco top-left">🍫</div>
+        <div class="fixed-choco top-right">🍫</div>
+        <div class="fixed-choco bottom-left">🍫</div>
+        <div class="fixed-choco bottom-right">🍫</div>
+
+        <!-- GRID -->
+        <div class="choco-grid" id="chocoGrid"></div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
